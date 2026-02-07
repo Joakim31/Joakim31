@@ -1,16 +1,64 @@
-## Hi there 👋
+## Hi there I'm Joakim👋
 
-<!--
-**Joakim31/Joakim31** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+Graduated in systems engineering  😎 with a passion for programming 🚀 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧠 What I do
+
+- Develop and maintain **safety-critical software**
+- Debug complex systems with deep call stacks and strict constraints
+- Work close to the system: OS, runtime, logs, traces
+- Collaborate in **international, agile teams**
+- Read documentation, specifications and standards.
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+- **Ada** (GNAT, debugging, system-level code)
+- **Java** (backend, enterprise systems)
+- Python
+- JavaScript
+- C++
+- PHP
+
+### Systems & Dev
+- Linux
+- Shell scripting
+- Git
+- CI/CD (foundations)
+- Debugging with **GDB**
+
+### Databases
+- PostgreSQL
+- Oracle
+- SQL Server
+- MySQL
+- MongoDB
+
+### Web & Tooling
+- React.js
+- Node.js
+- HTML / CSS
+- Selenium
+- Puppeteer
+- TailwindCSS
+
+### Methodologies
+- Scrum
+- Jira
+- Incident management
+- Agile delivery in regulated environments
+
+---
+
+## 🌍 Languages
+
+- Spanish: Native
+- English: B2+
+
+---
